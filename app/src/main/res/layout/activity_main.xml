@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#1E1E1E"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Music Streamer URL"
+        android:textSize="24sp"
+        android:textColor="#00BCD4"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="آدرس موزیک (URL) را وارد کنید:"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="مثال: http://.../music.mp3"
+        android:inputType="textUri"
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:backgroundTint="#424242"
+        android:textCursorDrawable="@null"
+        android:layout_marginBottom="40dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonClear"
+            android:layout_width="120dp"
+            android:layout_height="60dp"
+            android:text="پاک کردن"
+            android:textSize="18sp"
+            android:backgroundTint="#424242"
+            android:layout_marginEnd="16dp"/>
+
+        <Button
+            android:id="@+id/buttonSubmit"
+            android:layout_width="120dp"
+            android:layout_height="60dp"
+            android:text="پخش"
+            android:textSize="18sp"
+            android:backgroundTint="#00BCD4"/>
+    </LinearLayout>
+
+</LinearLayout>
